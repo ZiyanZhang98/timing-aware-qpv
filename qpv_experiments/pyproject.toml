@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enreditto-timing"
+version = "0.1.0"
+description = "QPV timing, synchronization uncertainty and causal-security research on Enreditto"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["enreditto>=0.2.0,<0.3", "numpy", "scipy", "matplotlib"]
+classifiers = ["Private :: Do Not Upload"]
+
+[project.scripts]
+enreditto-timing = "enreditto_timing.timing_study:main"
+enreditto-timing-restricted = "enreditto_timing.restricted_study:main"
+enreditto-timing-qdnl = "enreditto_timing.qdnl_study:main"
+
+[tool.setuptools.packages.find]
+include = ["enreditto_timing", "enreditto_timing.*"]
+
+[tool.setuptools]
+include-package-data = false

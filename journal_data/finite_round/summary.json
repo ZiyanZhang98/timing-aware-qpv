@@ -1,0 +1,1207 @@
+{
+  "model": "closed_WE_finite_round_study_v1",
+  "backend": "netsquid",
+  "independent_block_seeds": [
+    900001,
+    900002,
+    900003,
+    900004,
+    900005,
+    900006,
+    900007,
+    900008
+  ],
+  "blocks_per_N": 8,
+  "schematic_map_m": {
+    "Schiphol-rijk": [
+      43500.0,
+      -10500.0
+    ],
+    "Amsterdam": [
+      59500.0,
+      -5500.0
+    ],
+    "Aalsmeer": [
+      66000.0,
+      -24000.0
+    ],
+    "Den Haag": [
+      22500.0,
+      -74000.0
+    ],
+    "Delft": [
+      43000.0,
+      -50000.0
+    ],
+    "Utrecht": [
+      87000.0,
+      -45500.0
+    ],
+    "High-tech Campus": [
+      77000.0,
+      -80500.0
+    ],
+    "Eindhoven": [
+      87000.0,
+      -80500.0
+    ],
+    "Automotive": [
+      102500.0,
+      -80500.0
+    ],
+    "Waalre": [
+      95000.0,
+      -98500.0
+    ]
+  },
+  "map_provenance": "INFOCOM Fig. 8, manually digitized; 500 m/figure pixel, not surveyed coordinates",
+  "positive_control_verifiers": [
+    "Amsterdam",
+    "Den Haag",
+    "Utrecht"
+  ],
+  "positive_control_prover": "Delft",
+  "exhaustive_geometric_pair_scan": [
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Amsterdam",
+        "Utrecht"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Amsterdam",
+        "Eindhoven"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Amsterdam",
+        "Automotive"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Amsterdam",
+        "Waalre"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Amsterdam",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Aalsmeer",
+        "Den Haag"
+      ],
+      "prover": "Delft",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Aalsmeer",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Den Haag",
+        "Utrecht"
+      ],
+      "prover": "Delft",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Den Haag",
+        "High-tech Campus"
+      ],
+      "prover": "Delft",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Den Haag",
+        "Eindhoven"
+      ],
+      "prover": "Delft",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Den Haag",
+        "Automotive"
+      ],
+      "prover": "Delft",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Den Haag",
+        "Waalre"
+      ],
+      "prover": "Delft",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Den Haag",
+        "Waalre"
+      ],
+      "prover": "High-tech Campus",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Delft",
+        "Waalre"
+      ],
+      "prover": "High-tech Campus",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Utrecht",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Schiphol-rijk",
+        "Automotive",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Aalsmeer",
+        "Den Haag"
+      ],
+      "prover": "Delft",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Den Haag",
+        "Utrecht"
+      ],
+      "prover": "Delft",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Den Haag",
+        "Utrecht"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Den Haag",
+        "High-tech Campus"
+      ],
+      "prover": "Delft",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Den Haag",
+        "Eindhoven"
+      ],
+      "prover": "Delft",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Den Haag",
+        "Eindhoven"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Den Haag",
+        "Automotive"
+      ],
+      "prover": "Delft",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Den Haag",
+        "Automotive"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Den Haag",
+        "Waalre"
+      ],
+      "prover": "Delft",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Den Haag",
+        "Waalre"
+      ],
+      "prover": "High-tech Campus",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Den Haag",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Den Haag",
+        "Waalre"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Delft",
+        "Utrecht"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Delft",
+        "Eindhoven"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Delft",
+        "Automotive"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Delft",
+        "Waalre"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Delft",
+        "Waalre"
+      ],
+      "prover": "High-tech Campus",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Delft",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Utrecht",
+        "High-tech Campus"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "3/4",
+      "design_rounds": 275
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "High-tech Campus",
+        "Eindhoven"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "High-tech Campus",
+        "Automotive"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "High-tech Campus",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "High-tech Campus",
+        "Waalre"
+      ],
+      "prover": "Aalsmeer",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Aalsmeer",
+        "Den Haag",
+        "Waalre"
+      ],
+      "prover": "High-tech Campus",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Aalsmeer",
+        "Den Haag",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Aalsmeer",
+        "Delft",
+        "Waalre"
+      ],
+      "prover": "High-tech Campus",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Aalsmeer",
+        "Delft",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Aalsmeer",
+        "High-tech Campus",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Den Haag",
+        "Utrecht",
+        "Waalre"
+      ],
+      "prover": "High-tech Campus",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Den Haag",
+        "Utrecht",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Den Haag",
+        "Eindhoven",
+        "Waalre"
+      ],
+      "prover": "High-tech Campus",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Den Haag",
+        "Automotive",
+        "Waalre"
+      ],
+      "prover": "High-tech Campus",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Den Haag",
+        "Automotive",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Delft",
+        "Utrecht",
+        "Waalre"
+      ],
+      "prover": "High-tech Campus",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Delft",
+        "Utrecht",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Delft",
+        "Eindhoven",
+        "Waalre"
+      ],
+      "prover": "High-tech Campus",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Delft",
+        "Automotive",
+        "Waalre"
+      ],
+      "prover": "High-tech Campus",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Delft",
+        "Automotive",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    },
+    {
+      "verifiers": [
+        "Utrecht",
+        "High-tech Campus",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "h": "1",
+      "a": "1",
+      "design_rounds": null
+    }
+  ],
+  "positive_pairs_in_scan": 16,
+  "original_case_verifiers": [
+    "Amsterdam",
+    "Den Haag",
+    "Waalre"
+  ],
+  "original_case_prover": "Eindhoven",
+  "positive_control_config": {
+    "rounds": 1,
+    "seed": 7,
+    "positions_m": {
+      "V0": [
+        59500.0,
+        -5500.0
+      ],
+      "V1": [
+        22500.0,
+        -74000.0
+      ],
+      "V2": [
+        87000.0,
+        -45500.0
+      ],
+      "P": [
+        43000.0,
+        -50000.0
+      ]
+    },
+    "clocks": {},
+    "clock_estimates": {},
+    "noise": {
+      "mode": "iid_discrete",
+      "sigma_ns": 0.0,
+      "rho": 0.9,
+      "common_delay_ns": 0.0,
+      "input_delays_ns": {},
+      "timestamp_sigma_ns": 0.0,
+      "pre_jitter_ns": 0.0,
+      "post_jitter_ns": 0.0,
+      "fault_probability": 0.1,
+      "fault_amplitude_ns": 20.0,
+      "discrete_half_range_ns": 100.0
+    },
+    "link_overrides": {},
+    "honest_speed_m_s": 200000000.0,
+    "first_arrival_ns": 1000000.0,
+    "interval_ns": 2000000.0,
+    "pre_ns": 0.0,
+    "post_ns": 200.0,
+    "processing_budget_ns": 200.0,
+    "deadline_slack_ns": 100.0,
+    "sync_window_ns": 200.0,
+    "input_offsets_ns": {},
+    "memory_ns": null,
+    "input_bits": 1,
+    "function_table": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ]
+  },
+  "positive_control_deployment": {
+    "fractions": [
+      0.26,
+      0.26,
+      0.26
+    ],
+    "speed_m_s": 299792458.0,
+    "protected_radius_m": 10.0,
+    "pre_ns": 0.0,
+    "post_ns": 0.0
+  },
+  "positive_control_certificate": {
+    "model": "closed-WE-iid-discrete-v1",
+    "scope": "only W/E and hubs 0,1,2 chosen before each block; fixed supplied deployment",
+    "general_qpv_soundness": false,
+    "state_count": 81,
+    "scores": {
+      "c": 1,
+      "w": 0,
+      "l": 0,
+      "a": 0
+    },
+    "hard_abort": false,
+    "calibration_failure_budget": 0.0,
+    "law_source": "assumed known finite-support iid model, not fitted data",
+    "honest_correct_exact": "1",
+    "adversary_correct_upper_exact": "3/4",
+    "honest_lower": 1.0,
+    "adversary_upper": 0.7500000000000001,
+    "policies": [
+      {
+        "policy": "W",
+        "hub": 0,
+        "timely_exact": "0",
+        "probabilities_exact": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "min_margin_ns": -136382.4749102105,
+        "max_margin_ns": -136182.4749102105
+      },
+      {
+        "policy": "W",
+        "hub": 1,
+        "timely_exact": "0",
+        "probabilities_exact": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "min_margin_ns": -12067.513969715379,
+        "max_margin_ns": -11867.513969715379
+      },
+      {
+        "policy": "W",
+        "hub": 2,
+        "timely_exact": "0",
+        "probabilities_exact": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "min_margin_ns": -98345.48988092571,
+        "max_margin_ns": -98145.48988092571
+      },
+      {
+        "policy": "E",
+        "hub": 0,
+        "timely_exact": "1",
+        "probabilities_exact": [
+          "3/4",
+          "1/4",
+          "0",
+          "0"
+        ],
+        "min_margin_ns": 114609.61471901087,
+        "max_margin_ns": 114809.61471901087
+      },
+      {
+        "policy": "E",
+        "hub": 1,
+        "timely_exact": "0",
+        "probabilities_exact": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "min_margin_ns": -12067.513969715379,
+        "max_margin_ns": -11867.513969715379
+      },
+      {
+        "policy": "E",
+        "hub": 2,
+        "timely_exact": "1",
+        "probabilities_exact": [
+          "3/4",
+          "1/4",
+          "0",
+          "0"
+        ],
+        "min_margin_ns": 14715.586193048584,
+        "max_margin_ns": 14915.586193048584
+      }
+    ],
+    "status": "certified_for_closed_family",
+    "design": {
+      "rounds": 275,
+      "threshold": 0.9084936490538903,
+      "bounds": {
+        "status": "conditional_on_supplied_certificate",
+        "certificate": "docs/TON_RESTRICTED_PROOF.md; closed-WE-iid-discrete-v1",
+        "forge_upper": 9.993805151945307e-07,
+        "reject_upper": 0.009997934624099904
+      }
+    }
+  },
+  "qdnl_schematic_no_gap_control": {
+    "model": "closed-WE-iid-discrete-v1",
+    "scope": "only W/E and hubs 0,1,2 chosen before each block; fixed supplied deployment",
+    "general_qpv_soundness": false,
+    "state_count": 81,
+    "scores": {
+      "c": 1,
+      "w": 0,
+      "l": 0,
+      "a": 0
+    },
+    "hard_abort": false,
+    "calibration_failure_budget": 0.0,
+    "law_source": "assumed known finite-support iid model, not fitted data",
+    "honest_correct_exact": "1",
+    "adversary_correct_upper_exact": "1",
+    "honest_lower": 1.0,
+    "adversary_upper": 1.0,
+    "policies": [
+      {
+        "policy": "W",
+        "hub": 0,
+        "timely_exact": "0",
+        "probabilities_exact": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "min_margin_ns": -336919.8335195349,
+        "max_margin_ns": -336719.8335195349
+      },
+      {
+        "policy": "W",
+        "hub": 1,
+        "timely_exact": "0",
+        "probabilities_exact": [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        "min_margin_ns": -218192.51405369354,
+        "max_margin_ns": -217992.51405369354
+      },
+      {
+        "policy": "W",
+        "hub": 2,
+        "timely_exact": "1",
+        "probabilities_exact": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        "min_margin_ns": 130162.3529773857,
+        "max_margin_ns": 130362.3529773857
+      },
+      {
+        "policy": "E",
+        "hub": 0,
+        "timely_exact": "1",
+        "probabilities_exact": [
+          "3/4",
+          "1/4",
+          "0",
+          "0"
+        ],
+        "min_margin_ns": 131479.55991134263,
+        "max_margin_ns": 131679.55991134263
+      },
+      {
+        "policy": "E",
+        "hub": 1,
+        "timely_exact": "1",
+        "probabilities_exact": [
+          "3/4",
+          "1/4",
+          "0",
+          "0"
+        ],
+        "min_margin_ns": 1218.326870667428,
+        "max_margin_ns": 1418.326870667428
+      },
+      {
+        "policy": "E",
+        "hub": 2,
+        "timely_exact": "1",
+        "probabilities_exact": [
+          "3/4",
+          "1/4",
+          "0",
+          "0"
+        ],
+        "min_margin_ns": 130162.3529773857,
+        "max_margin_ns": 130362.3529773857
+      }
+    ],
+    "status": "no_positive_gap",
+    "design": null
+  },
+  "source_sha256": {
+    "finite_round_study.py": "c5d3ccaafe8c09ebed2e395996fbd278da3ec8a3b95e2d83fda6f0bdc290f327",
+    "qdnl_algorithms.py": "dab3557b66f95b0c993d934dfbb2d1e907063279d0ddc11224e3764248567381",
+    "certificate.py": "cceff2cad2fb7336035fb0edbc1409335089e49d854de3b058f556d6d9bc0e3e",
+    "security.py": "8f27b92b575fd28e385d72a985fda44f2216a6a9fcbd6602a5cc0b7313d5d9e8",
+    "distributed.py": "d62011a850d437164783cbad58a1b3c07523d9b876a27e5ac62010b5a3a1507c",
+    "simulation.py": "0180647438eabbceaca1c57232ac217b65b0e3a38ee704a6b27227f50b3fb4d5",
+    "model.py": "1bd9fe126748567a5d271606781e687a0d9727dcf45c0fb702e872121db57b47"
+  },
+  "rows": [
+    {
+      "N": 25,
+      "integer_threshold": 23,
+      "threshold": 0.9084936490538903,
+      "empirical_honest_reject": 0.0,
+      "exact_iid_honest_reject": 0.0,
+      "empirical_worst_policy_forge": 0.0,
+      "exact_worst_policy_forge": 0.03210852088170669,
+      "bounds": {
+        "status": "conditional_on_supplied_certificate",
+        "certificate": "docs/TON_RESTRICTED_PROOF.md",
+        "forge_upper": 0.2847875430986281,
+        "reject_upper": 0.6579208700483368
+      },
+      "policies": [
+        {
+          "policy": "W",
+          "hub": 0,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "W",
+          "hub": 1,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "W",
+          "hub": 2,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "E",
+          "hub": 0,
+          "single_round_correct": 0.75,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.03210852088170669
+        },
+        {
+          "policy": "E",
+          "hub": 1,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "E",
+          "hub": 2,
+          "single_round_correct": 0.75,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.03210852088170669
+        }
+      ]
+    },
+    {
+      "N": 50,
+      "integer_threshold": 46,
+      "threshold": 0.9084936490538903,
+      "empirical_honest_reject": 0.0,
+      "exact_iid_honest_reject": 0.0,
+      "empirical_worst_policy_forge": 0.0,
+      "exact_worst_policy_forge": 0.0021083665854997723,
+      "bounds": {
+        "status": "conditional_on_supplied_certificate",
+        "certificate": "docs/TON_RESTRICTED_PROOF.md",
+        "forge_upper": 0.08110394470415294,
+        "reject_upper": 0.4328598712451605
+      },
+      "policies": [
+        {
+          "policy": "W",
+          "hub": 0,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "W",
+          "hub": 1,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "W",
+          "hub": 2,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "E",
+          "hub": 0,
+          "single_round_correct": 0.75,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0021083665854997723
+        },
+        {
+          "policy": "E",
+          "hub": 1,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "E",
+          "hub": 2,
+          "single_round_correct": 0.75,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0021083665854997723
+        }
+      ]
+    },
+    {
+      "N": 100,
+      "integer_threshold": 91,
+      "threshold": 0.9084936490538903,
+      "empirical_honest_reject": 0.0,
+      "exact_iid_honest_reject": 0.0,
+      "empirical_worst_policy_forge": 0.0,
+      "exact_worst_policy_forge": 4.3080914539989577e-05,
+      "bounds": {
+        "status": "conditional_on_supplied_certificate",
+        "certificate": "docs/TON_RESTRICTED_PROOF.md",
+        "forge_upper": 0.006577849846574299,
+        "reject_upper": 0.1873676681343769
+      },
+      "policies": [
+        {
+          "policy": "W",
+          "hub": 0,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "W",
+          "hub": 1,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "W",
+          "hub": 2,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "E",
+          "hub": 0,
+          "single_round_correct": 0.75,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 4.3080914539989577e-05
+        },
+        {
+          "policy": "E",
+          "hub": 1,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "E",
+          "hub": 2,
+          "single_round_correct": 0.75,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 4.3080914539989577e-05
+        }
+      ]
+    },
+    {
+      "N": 275,
+      "integer_threshold": 250,
+      "threshold": 0.9084936490538903,
+      "empirical_honest_reject": 0.0,
+      "exact_iid_honest_reject": 0.0,
+      "empirical_worst_policy_forge": 0.0,
+      "exact_worst_policy_forge": 1.4752849844489846e-11,
+      "bounds": {
+        "status": "conditional_on_supplied_certificate",
+        "certificate": "docs/TON_RESTRICTED_PROOF.md",
+        "forge_upper": 9.993805151945307e-07,
+        "reject_upper": 0.009997934624099904
+      },
+      "policies": [
+        {
+          "policy": "W",
+          "hub": 0,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "W",
+          "hub": 1,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "W",
+          "hub": 2,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "E",
+          "hub": 0,
+          "single_round_correct": 0.75,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 1.4752849844489846e-11
+        },
+        {
+          "policy": "E",
+          "hub": 1,
+          "single_round_correct": 0.0,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 0.0
+        },
+        {
+          "policy": "E",
+          "hub": 2,
+          "single_round_correct": 0.75,
+          "empirical_forge": 0.0,
+          "exact_iid_forge": 1.4752849844489846e-11
+        }
+      ]
+    }
+  ],
+  "interpretation": "Empirical frequencies are implementation checks; exact iid tails and concentration bounds use the proved closed W/E model only. No general QPV claim."
+}

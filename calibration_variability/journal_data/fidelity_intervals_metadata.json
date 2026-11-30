@@ -1,0 +1,14 @@
+{
+  "trials": 200,
+  "percentile_range": [
+    5,
+    95
+  ],
+  "vvs": "Original seeds, original fixed reference labels; independent subset draws from each 512-block pool.",
+  "mpli": "200 independent 16-block calibration datasets per stress; 64 rounds/block; original 32-block empirical ground truth fixed.",
+  "mpli_trial_zero": "Original archived calibration seeds, checked against original metrics.",
+  "mpli_new_seeds": "70000000 + stress_index * 1000000 + trial * 100, trials 1..199; 16 consecutive seeds per run.",
+  "interval_interpretation": "Empirical 5th--95th percentile range of repeated decisions, not a confidence interval for the mean.",
+  "benchmark_sha256": "7464cf02c5ca68c621d658455b97ea0c7121541b5d8bb341a63deb9b93193d90",
+  "script_sha256": "2ff6b9ea98f474a49431d61288bbd5f7e6297e4cbd93dce76380a62cff923ee2"
+}

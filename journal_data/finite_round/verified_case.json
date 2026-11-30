@@ -1,0 +1,361 @@
+{
+  "scope": "closed six-policy family only, fixed interception deployment, known finite-support iid timing law",
+  "cases": [
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Den Haag",
+        "Utrecht"
+      ],
+      "prover": "Delft",
+      "slack_ns": 0.0,
+      "certificate": {
+        "model": "closed-WE-iid-discrete-v1",
+        "scope": "only W/E and hubs 0,1,2 chosen before each block; fixed supplied deployment",
+        "general_qpv_soundness": false,
+        "state_count": 81,
+        "scores": {
+          "c": 1,
+          "w": 0,
+          "l": 0,
+          "a": 0
+        },
+        "hard_abort": false,
+        "calibration_failure_budget": 0.0,
+        "law_source": "assumed known finite-support iid model, not fitted data",
+        "honest_correct_exact": "16/81",
+        "adversary_correct_upper_exact": "3/4",
+        "honest_lower": 0.19753086419753083,
+        "adversary_upper": 0.7500000000000001,
+        "policies": [
+          {
+            "policy": "W",
+            "hub": 0,
+            "timely_exact": "0",
+            "probabilities_exact": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "min_margin_ns": -136482.47491021053,
+            "max_margin_ns": -136282.47491021053
+          },
+          {
+            "policy": "W",
+            "hub": 1,
+            "timely_exact": "0",
+            "probabilities_exact": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "min_margin_ns": -12167.513969715408,
+            "max_margin_ns": -11967.513969715408
+          },
+          {
+            "policy": "W",
+            "hub": 2,
+            "timely_exact": "0",
+            "probabilities_exact": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "min_margin_ns": -98445.48988092571,
+            "max_margin_ns": -98245.48988092571
+          },
+          {
+            "policy": "E",
+            "hub": 0,
+            "timely_exact": "1",
+            "probabilities_exact": [
+              "3/4",
+              "1/4",
+              "0",
+              "0"
+            ],
+            "min_margin_ns": 114509.61471901087,
+            "max_margin_ns": 114709.61471901087
+          },
+          {
+            "policy": "E",
+            "hub": 1,
+            "timely_exact": "0",
+            "probabilities_exact": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "min_margin_ns": -12167.513969715408,
+            "max_margin_ns": -11967.513969715408
+          },
+          {
+            "policy": "E",
+            "hub": 2,
+            "timely_exact": "1",
+            "probabilities_exact": [
+              "3/4",
+              "1/4",
+              "0",
+              "0"
+            ],
+            "min_margin_ns": 14615.586193048584,
+            "max_margin_ns": 14815.586193048584
+          }
+        ],
+        "status": "no_positive_gap",
+        "design": null
+      }
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Den Haag",
+        "Utrecht"
+      ],
+      "prover": "Delft",
+      "slack_ns": 100.0,
+      "certificate": {
+        "model": "closed-WE-iid-discrete-v1",
+        "scope": "only W/E and hubs 0,1,2 chosen before each block; fixed supplied deployment",
+        "general_qpv_soundness": false,
+        "state_count": 81,
+        "scores": {
+          "c": 1,
+          "w": 0,
+          "l": 0,
+          "a": 0
+        },
+        "hard_abort": false,
+        "calibration_failure_budget": 0.0,
+        "law_source": "assumed known finite-support iid model, not fitted data",
+        "honest_correct_exact": "1",
+        "adversary_correct_upper_exact": "3/4",
+        "honest_lower": 1.0,
+        "adversary_upper": 0.7500000000000001,
+        "policies": [
+          {
+            "policy": "W",
+            "hub": 0,
+            "timely_exact": "0",
+            "probabilities_exact": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "min_margin_ns": -136382.47491021053,
+            "max_margin_ns": -136182.47491021053
+          },
+          {
+            "policy": "W",
+            "hub": 1,
+            "timely_exact": "0",
+            "probabilities_exact": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "min_margin_ns": -12067.513969715408,
+            "max_margin_ns": -11867.513969715408
+          },
+          {
+            "policy": "W",
+            "hub": 2,
+            "timely_exact": "0",
+            "probabilities_exact": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "min_margin_ns": -98345.48988092571,
+            "max_margin_ns": -98145.48988092571
+          },
+          {
+            "policy": "E",
+            "hub": 0,
+            "timely_exact": "1",
+            "probabilities_exact": [
+              "3/4",
+              "1/4",
+              "0",
+              "0"
+            ],
+            "min_margin_ns": 114609.61471901087,
+            "max_margin_ns": 114809.61471901087
+          },
+          {
+            "policy": "E",
+            "hub": 1,
+            "timely_exact": "0",
+            "probabilities_exact": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "min_margin_ns": -12067.513969715408,
+            "max_margin_ns": -11867.513969715408
+          },
+          {
+            "policy": "E",
+            "hub": 2,
+            "timely_exact": "1",
+            "probabilities_exact": [
+              "3/4",
+              "1/4",
+              "0",
+              "0"
+            ],
+            "min_margin_ns": 14715.586193048584,
+            "max_margin_ns": 14915.586193048584
+          }
+        ],
+        "status": "certified_for_closed_family",
+        "design": {
+          "rounds": 275,
+          "threshold": 0.9084936490538903,
+          "bounds": {
+            "status": "conditional_on_supplied_certificate",
+            "certificate": "docs/TIMING_RESTRICTED_PROOF.md; closed-WE-iid-discrete-v1",
+            "forge_upper": 9.993805151945307e-07,
+            "reject_upper": 0.009997934624099904
+          }
+        }
+      }
+    },
+    {
+      "verifiers": [
+        "Amsterdam",
+        "Den Haag",
+        "Waalre"
+      ],
+      "prover": "Eindhoven",
+      "slack_ns": 100.0,
+      "certificate": {
+        "model": "closed-WE-iid-discrete-v1",
+        "scope": "only W/E and hubs 0,1,2 chosen before each block; fixed supplied deployment",
+        "general_qpv_soundness": false,
+        "state_count": 81,
+        "scores": {
+          "c": 1,
+          "w": 0,
+          "l": 0,
+          "a": 0
+        },
+        "hard_abort": false,
+        "calibration_failure_budget": 0.0,
+        "law_source": "assumed known finite-support iid model, not fitted data",
+        "honest_correct_exact": "1",
+        "adversary_correct_upper_exact": "1",
+        "honest_lower": 1.0,
+        "adversary_upper": 1.0,
+        "policies": [
+          {
+            "policy": "W",
+            "hub": 0,
+            "timely_exact": "0",
+            "probabilities_exact": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "min_margin_ns": -336919.83351953485,
+            "max_margin_ns": -336719.83351953485
+          },
+          {
+            "policy": "W",
+            "hub": 1,
+            "timely_exact": "0",
+            "probabilities_exact": [
+              "0",
+              "0",
+              "0",
+              "1"
+            ],
+            "min_margin_ns": -218192.51405369354,
+            "max_margin_ns": -217992.51405369354
+          },
+          {
+            "policy": "W",
+            "hub": 2,
+            "timely_exact": "1",
+            "probabilities_exact": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ],
+            "min_margin_ns": 130162.35297738582,
+            "max_margin_ns": 130362.35297738582
+          },
+          {
+            "policy": "E",
+            "hub": 0,
+            "timely_exact": "1",
+            "probabilities_exact": [
+              "3/4",
+              "1/4",
+              "0",
+              "0"
+            ],
+            "min_margin_ns": 131479.55991134263,
+            "max_margin_ns": 131679.55991134263
+          },
+          {
+            "policy": "E",
+            "hub": 1,
+            "timely_exact": "1",
+            "probabilities_exact": [
+              "3/4",
+              "1/4",
+              "0",
+              "0"
+            ],
+            "min_margin_ns": 1218.326870667428,
+            "max_margin_ns": 1418.326870667428
+          },
+          {
+            "policy": "E",
+            "hub": 2,
+            "timely_exact": "1",
+            "probabilities_exact": [
+              "3/4",
+              "1/4",
+              "0",
+              "0"
+            ],
+            "min_margin_ns": 130162.35297738582,
+            "max_margin_ns": 130362.35297738582
+          }
+        ],
+        "status": "no_positive_gap",
+        "design": null
+      }
+    }
+  ],
+  "archived_native_validation": {
+    "backend": "netsquid",
+    "blocks_at_N275": 8,
+    "honest_acceptances": 8,
+    "attack_acceptances_each_of_six_policies": 0
+  },
+  "archive_sha256": {
+    "summary.json": "5baf7f83af63263d7551d11dcf75bc2db1b2283e6e0f901c8ccb505baa51df3e",
+    "blocks.csv": "35ceea5ef7965dd84a944bd1c0367155f4da06a9a5a8e05bb8dbac27735e348e"
+  },
+  "threshold_bounds_at_N275": {
+    "status": "conditional_on_supplied_certificate",
+    "certificate": "docs/TON_RESTRICTED_PROOF.md",
+    "forge_upper": 9.993805151945307e-07,
+    "reject_upper": 0.009997934624099904
+  },
+  "exact_worst_iid_tail_at_N275": 1.4752849844489846e-11
+}

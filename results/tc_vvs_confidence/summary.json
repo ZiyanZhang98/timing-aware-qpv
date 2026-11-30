@@ -1,0 +1,182 @@
+{
+  "confidence": 0.95,
+  "independent_sampling_unit": "128-round block mean",
+  "method": "Fixed-sample Chernoff-KL inversion for independent [0,1] block means",
+  "scope": "Pointwise, fixed setting and budget; not simultaneous or valid after adaptive selection",
+  "t_intervals": "Approximate normal-block diagnostics; not finite-sample guarantees, particularly for small budgets or zero sample variance",
+  "reference": "Original 512-block 99% t-based labels retained as empirical comparators, not known ground truth",
+  "selection_rule_changed": false,
+  "legacy_metrics_reproduced": true,
+  "budgets": [
+    {
+      "blocks": 2,
+      "trials": 200,
+      "cases": 108,
+      "empirical_selected_count": 3671,
+      "selected_with_two_sided_support": 0,
+      "selected_with_one_sided_support": 0,
+      "median_interval_width": 0.9345905839536477,
+      "selected_t_zero_variance_count": 2468
+    },
+    {
+      "blocks": 4,
+      "trials": 200,
+      "cases": 108,
+      "empirical_selected_count": 3197,
+      "selected_with_two_sided_support": 0,
+      "selected_with_one_sided_support": 0,
+      "median_interval_width": 0.8078416866728482,
+      "selected_t_zero_variance_count": 2126
+    },
+    {
+      "blocks": 8,
+      "trials": 200,
+      "cases": 108,
+      "empirical_selected_count": 2897,
+      "selected_with_two_sided_support": 0,
+      "selected_with_one_sided_support": 0,
+      "median_interval_width": 0.6446325656883961,
+      "selected_t_zero_variance_count": 1897
+    },
+    {
+      "blocks": 16,
+      "trials": 200,
+      "cases": 108,
+      "empirical_selected_count": 2789,
+      "selected_with_two_sided_support": 0,
+      "selected_with_one_sided_support": 0,
+      "median_interval_width": 0.49031973873416146,
+      "selected_t_zero_variance_count": 1607
+    },
+    {
+      "blocks": 32,
+      "trials": 200,
+      "cases": 108,
+      "empirical_selected_count": 2747,
+      "selected_with_two_sided_support": 0,
+      "selected_with_one_sided_support": 0,
+      "median_interval_width": 0.3600215660198847,
+      "selected_t_zero_variance_count": 1271
+    },
+    {
+      "blocks": 64,
+      "trials": 200,
+      "cases": 108,
+      "empirical_selected_count": 2752,
+      "selected_with_two_sided_support": 0,
+      "selected_with_one_sided_support": 1666,
+      "median_interval_width": 0.25985137957003357,
+      "selected_t_zero_variance_count": 959
+    }
+  ],
+  "selection_diagnostics": [
+    {
+      "blocks": 2,
+      "method": "empirical_mean",
+      "false_inclusion": 0.052659574468085106,
+      "false_exclusion": 0.0425
+    },
+    {
+      "blocks": 2,
+      "method": "approximate_t_lcb95",
+      "false_inclusion": 0.014627659574468085,
+      "false_exclusion": 0.13071428571428573
+    },
+    {
+      "blocks": 2,
+      "method": "bounded_lcb95_diagnostic",
+      "false_inclusion": 0.0,
+      "false_exclusion": 1.0
+    },
+    {
+      "blocks": 4,
+      "method": "empirical_mean",
+      "false_inclusion": 0.027606382978723403,
+      "false_exclusion": 0.04357142857142857
+    },
+    {
+      "blocks": 4,
+      "method": "approximate_t_lcb95",
+      "false_inclusion": 0.007819148936170212,
+      "false_exclusion": 0.10857142857142857
+    },
+    {
+      "blocks": 4,
+      "method": "bounded_lcb95_diagnostic",
+      "false_inclusion": 0.0,
+      "false_exclusion": 1.0
+    },
+    {
+      "blocks": 8,
+      "method": "empirical_mean",
+      "false_inclusion": 0.011170212765957447,
+      "false_exclusion": 0.040357142857142855
+    },
+    {
+      "blocks": 8,
+      "method": "approximate_t_lcb95",
+      "false_inclusion": 0.002021276595744681,
+      "false_exclusion": 0.10321428571428572
+    },
+    {
+      "blocks": 8,
+      "method": "bounded_lcb95_diagnostic",
+      "false_inclusion": 0.0,
+      "false_exclusion": 1.0
+    },
+    {
+      "blocks": 16,
+      "method": "empirical_mean",
+      "false_inclusion": 0.0044148936170212765,
+      "false_exclusion": 0.03357142857142857
+    },
+    {
+      "blocks": 16,
+      "method": "approximate_t_lcb95",
+      "false_inclusion": 0.0005319148936170213,
+      "false_exclusion": 0.10535714285714286
+    },
+    {
+      "blocks": 16,
+      "method": "bounded_lcb95_diagnostic",
+      "false_inclusion": 0.0,
+      "false_exclusion": 1.0
+    },
+    {
+      "blocks": 32,
+      "method": "empirical_mean",
+      "false_inclusion": 0.0015425531914893618,
+      "false_exclusion": 0.029285714285714286
+    },
+    {
+      "blocks": 32,
+      "method": "approximate_t_lcb95",
+      "false_inclusion": 5.319148936170213e-05,
+      "false_exclusion": 0.10285714285714286
+    },
+    {
+      "blocks": 32,
+      "method": "bounded_lcb95_diagnostic",
+      "false_inclusion": 0.0,
+      "false_exclusion": 1.0
+    },
+    {
+      "blocks": 64,
+      "method": "empirical_mean",
+      "false_inclusion": 0.000425531914893617,
+      "false_exclusion": 0.02
+    },
+    {
+      "blocks": 64,
+      "method": "approximate_t_lcb95",
+      "false_inclusion": 0.0,
+      "false_exclusion": 0.09535714285714286
+    },
+    {
+      "blocks": 64,
+      "method": "bounded_lcb95_diagnostic",
+      "false_inclusion": 0.0,
+      "false_exclusion": 0.405
+    }
+  ]
+}
